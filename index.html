@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mohammed Raheeq, a Computer Science (Data Science) student building interfaces and exploring data.">
+  <title>Mohammed Raheeq — Portfolio</title>
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.dataset.jsReady) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+    try {
+      var storedTheme = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = storedTheme === "dark" ? "dark" : "light";
+    } catch (error) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/project-page.css">
+</head>
+<body data-page="home" data-base="">
+  <div class="page">
+    <header class="site-header" id="site-header"></header>
+    <aside class="side-rail" id="side-rail" aria-label="Section navigation"></aside>
+    <div class="site-content">
+      <main class="site-main">
+        <section class="section section--hero" id="home" aria-labelledby="hero-title">
+          <div class="hero__shapes" data-parallax="0.08" aria-hidden="true">
+            <span class="hero__shape hero__shape--one float"></span>
+            <span class="hero__shape hero__shape--two float float--slow"></span>
+            <span class="hero__shape hero__shape--three float float--slower"></span>
+          </div>
+          <div class="container hero reveal">
+            <div class="hero__intro">
+              <p class="eyebrow">Software development × data science</p>
+              <span class="badge hero__badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                Open to internships
+              </span>
+            </div>
+            <div class="hero__identity">
+              <h1 class="hero__name" id="hero-title" data-split-name>Mohammed Raheeq</h1>
+              <div class="hero__avatar" data-hero-avatar aria-hidden="true"><span>MR</span></div>
+            </div>
+            <p class="hero__roles">
+              <span class="hero__roles-prefix">I am a </span><span data-typewriter>Vibecoder</span><span class="hero__cursor" aria-hidden="true"></span>
+            </p>
+            <p class="lead hero__lead">I turn ideas into clean interfaces and explore the stories hidden inside data. Currently studying Computer Science (Data Science) and open to internships.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary magnetic" href="#projects" data-magnetic>View projects <span aria-hidden="true">→</span></a>
+              <a class="btn btn--ghost magnetic" href="#contact" data-magnetic>Let's talk <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero__meta">
+              <span>B.Tech CSE · Data Science</span>
+              <span>AITM Bhatkal</span>
+              <span>2nd year · 3rd semester</span>
+            </div>
+          </div>
+          <a class="hero__scroll" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+          <div class="container section-layout">
+            <div class="section__header reveal">
+              <p class="eyebrow">01 — About</p>
+              <h2 class="section-title" id="about-title">Developer by logic. Designer by instinct.</h2>
+              <p class="lead">A second-year Data Science student exploring the space between code, design, and play.</p>
+            </div>
+            <div class="bento about-bento">
+              <article class="card card--glass about-card about-card--intro bento__span-8 reveal">
+                <p class="about-card__label">Profile</p>
+                <p>I’m Mohammed Raheeq, a Computer Science (Data Science) student at AITM Bhatkal. I enjoy building interfaces that feel simple, experimenting with data, and learning by making things.</p>
+                <p class="placeholder">[Full about story, career goals, and location will be added here.]</p>
+                <div class="cluster">
+                  <span class="tag">Curious</span>
+                  <span class="tag">Visual thinker</span>
+                  <span class="tag">Fast learner</span>
+                </div>
+              </article>
+              <article class="card card--glass about-card about-card--accent bento__span-4 reveal">
+                <p class="about-card__label">Currently</p>
+                <h3>B.Tech CSE<br>Data Science</h3>
+                <p>AITM Bhatkal</p>
+                <div class="cluster">
+                  <span class="tag">2nd year</span>
+                  <span class="tag">3rd semester</span>
+                </div>
+              </article>
+              <article class="card card--glass about-card bento__span-4 reveal">
+                <p class="about-card__label">Focus</p>
+                <ul class="about-card__list">
+                  <li>Front-end craft</li>
+                  <li>Data storytelling</li>
+                  <li>Visual identity</li>
+                </ul>
+              </article>
+              <article class="card card--glass about-card bento__span-4 reveal">
+                <p class="about-card__label">Toolbox</p>
+                <div class="cluster">
+                  <span class="tag">Python</span>
+                  <span class="tag">C</span>
+                  <span class="tag">Java</span>
+                  <span class="tag">HTML</span>
+                  <span class="tag">VS Code</span>
+                  <span class="tag">GitHub</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">Canva</span>
+                </div>
+              </article>
+              <article class="card card--glass about-card bento__span-4 reveal">
+                <p class="about-card__label">Off-screen</p>
+                <p>Gaming, origami, and collecting visual references on Pinterest.</p>
+                <div class="cluster">
+                  <span class="tag">Gamer</span>
+                  <span class="tag">Origami · Beginner</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <div class="container section-layout">
+            <div class="section__header reveal">
+              <p class="eyebrow">02 — Skills</p>
+              <h2 class="section-title" id="skills-title">Tools I use to think and build.</h2>
+              <p class="lead">A growing toolkit across programming, design, and the daily craft of making things.</p>
+            </div>
+            <div class="skills-layout">
+              <article class="card card--glass skills-panel reveal">
+                <h3 class="skills-panel__title">Languages</h3>
+                <div class="progress" style="--progress: 70%">
+                  <div class="progress__meta"><span>Python</span><span class="muted">Intermediate</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span class="progress__bar"></span></div>
+                </div>
+                <div class="progress" style="--progress: 65%">
+                  <div class="progress__meta"><span>C</span><span class="muted">Intermediate</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="C proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="progress__bar"></span></div>
+                </div>
+                <div class="progress" style="--progress: 40%">
+                  <div class="progress__meta"><span>Java</span><span class="muted">Beginner</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="Java proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span class="progress__bar"></span></div>
+                </div>
+                <div class="progress" style="--progress: 75%">
+                  <div class="progress__meta"><span>HTML</span><span class="muted">Intermediate</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="HTML proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span class="progress__bar"></span></div>
+                </div>
+              </article>
+              <article class="card card--glass skills-panel reveal">
+                <h3 class="skills-panel__title">Development tools</h3>
+                <div class="skills-tags">
+                  <span class="tag">VS Code</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">GitHub</span>
+                  <span class="tag">opencode</span>
+                  <span class="tag">Claude AI</span>
+                </div>
+                <p class="skills-note">Editors, version control, and AI-assisted workflows for moving from idea to implementation.</p>
+              </article>
+              <article class="card card--glass skills-panel reveal">
+                <h3 class="skills-panel__title">Design tools</h3>
+                <div class="skills-tags">
+                  <span class="tag">Canva</span>
+                  <span class="tag">Pinterest</span>
+                  <span class="tag">Figma</span>
+                </div>
+                <p class="skills-note">Layout, moodboards, and visual references for shaping clear and expressive interfaces.</p>
+              </article>
+              <article class="card card--glass skills-panel reveal">
+                <h3 class="skills-panel__title">Beyond the screen</h3>
+                <div class="skills-tags">
+                  <span class="tag">English speaking · Intermediate</span>
+                  <span class="tag">Origami · Beginner</span>
+                  <span class="tag">Gaming</span>
+                </div>
+                <p class="skills-note">Communication, patience, and pattern recognition built outside the syllabus.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">03 — Projects</p>
+              <h2 class="section-title" id="projects-title">Selected experiments and works in progress.</h2>
+              <p class="lead">Two featured placeholders are ready for real case studies. Expand a card for a quick overview or open the full project page.</p>
+            </div>
+            <div class="projects-grid">
+              <article class="project-card card card--glass reveal" data-project-card>
+                <div class="project-card__top">
+                  <span class="project-card__index">01</span>
+                  <span class="badge badge--muted">Placeholder</span>
+                </div>
+                <div class="project-card__visual" aria-hidden="true"><span>01</span></div>
+                <h3>Project title placeholder</h3>
+                <p class="muted">A short project summary will sit here, describing the problem, the approach, and the outcome.</p>
+                <div class="cluster">
+                  <span class="tag">Python</span>
+                  <span class="tag">HTML</span>
+                  <span class="tag">Figma</span>
+                </div>
+                <div class="project-card__actions">
+                  <button class="btn btn--ghost btn--sm" type="button" data-project-toggle aria-expanded="false" aria-controls="project-01-details">View details</button>
+                  <a class="btn btn--primary btn--sm" href="projects/project-01.html">Open case study <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="project-card__details" id="project-01-details" hidden>
+                  <p>Placeholder: this area will hold the project context, your role, and the key decisions behind the build.</p>
+                  <div class="project-card__facts">
+                    <div><span>Role</span><span>Placeholder</span></div>
+                    <div><span>Timeline</span><span>Placeholder</span></div>
+                    <div><span>Stack</span><span>Placeholder</span></div>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card card card--glass reveal" data-project-card>
+                <div class="project-card__top">
+                  <span class="project-card__index">02</span>
+                  <span class="badge badge--muted">Placeholder</span>
+                </div>
+                <div class="project-card__visual" aria-hidden="true"><span>02</span></div>
+                <h3>Project title placeholder</h3>
+                <p class="muted">A second case study placeholder for a data-driven or design-led project.</p>
+                <div class="cluster">
+                  <span class="tag">Data Science</span>
+                  <span class="tag">Canva</span>
+                  <span class="tag">Charts</span>
+                </div>
+                <div class="project-card__actions">
+                  <button class="btn btn--ghost btn--sm" type="button" data-project-toggle aria-expanded="false" aria-controls="project-02-details">View details</button>
+                  <a class="btn btn--primary btn--sm" href="projects/project-02.html">Open case study <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="project-card__details" id="project-02-details" hidden>
+                  <p>Placeholder: this area will hold the project context, your role, and the key decisions behind the build.</p>
+                  <div class="project-card__facts">
+                    <div><span>Role</span><span>Placeholder</span></div>
+                    <div><span>Timeline</span><span>Placeholder</span></div>
+                    <div><span>Stack</span><span>Placeholder</span></div>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card project-card--placeholder card reveal">
+                <div class="project-card__top">
+                  <span class="project-card__index">03</span>
+                  <span class="badge badge--muted">Coming soon</span>
+                </div>
+                <div class="project-card__visual" aria-hidden="true"><span>+</span></div>
+                <h3>Next project loading</h3>
+                <p class="muted">A reserved space for the next build. New work will be added as it is finished.</p>
+                <div class="project-card__actions">
+                  <a class="btn btn--ghost btn--sm" href="#contact">Suggest a collaboration <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="data-ai" aria-labelledby="data-ai-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">04 — Data Science &amp; AI</p>
+              <h2 class="section-title" id="data-ai-title">Data is another design material.</h2>
+              <p class="lead">A notebook-style space for experiments in Python, visual analysis, and AI-assisted workflows.</p>
+            </div>
+            <div class="notebook reveal">
+              <div class="notebook__bar">
+                <span class="notebook__dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="notebook__file">exploration.ipynb</span>
+                <span class="badge badge--muted">Sample data</span>
+              </div>
+              <div class="notebook__body">
+                <div class="notebook__cell">
+                  <p class="notebook__prompt">In [1]:</p>
+                  <pre class="notebook__code"><code>import pandas as pd
+import matplotlib.pyplot as plt
+
+focus = pd.read_csv("sample_focus.csv")
+focus.groupby("week")["hours"].mean()</code></pre>
+                </div>
+                <div class="notebook__cell notebook__cell--output">
+                  <p class="notebook__prompt">Out [1]:</p>
+                  <div class="chart-wrap">
+                    <canvas id="learning-chart" role="img" aria-label="Illustrative line chart of sample focus hours across six weeks">Your browser does not support the canvas element.</canvas>
+                  </div>
+                  <p class="chart-note">Illustrative sample data. Replace this chart with real notebook insights.</p>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid--3 data-cards">
+              <article class="card data-card reveal">
+                <span class="data-card__number">01</span>
+                <h3>Python for analysis</h3>
+                <p class="muted">Cleaning, exploring, and shaping data with a practical, question-first approach.</p>
+              </article>
+              <article class="card data-card reveal">
+                <span class="data-card__number">02</span>
+                <h3>Visual storytelling</h3>
+                <p class="muted">Turning tables into clear visuals that help people see the point quickly.</p>
+              </article>
+              <article class="card data-card reveal">
+                <span class="data-card__number">03</span>
+                <h3>AI-assisted workflow</h3>
+                <p class="muted">Using AI tools to explore options, speed up iteration, and learn in public.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">05 — Experience</p>
+              <h2 class="section-title" id="experience-title">The timeline is just getting started.</h2>
+              <p class="lead">Internships, freelance work, and collaborative projects will appear here as they happen.</p>
+            </div>
+            <div class="timeline">
+              <article class="timeline__item reveal">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__content card card--glass">
+                  <p class="eyebrow">Now</p>
+                  <h3>Learning in public</h3>
+                  <p class="muted">Building small projects, testing ideas, and documenting the process while studying.</p>
+                </div>
+              </article>
+              <article class="timeline__item reveal">
+                <span class="timeline__dot" aria-hidden="true"></span>
+                <div class="timeline__content card card--glass">
+                  <p class="eyebrow">Next</p>
+                  <h3>Internship opportunity</h3>
+                  <p class="muted">Experience details coming soon. Open to internships in software development, design, or data.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">06 — Education</p>
+              <h2 class="section-title" id="education-title">Foundations in computer science, with data at the centre.</h2>
+            </div>
+            <div class="split">
+              <article class="card card--glass education-card reveal">
+                <p class="eyebrow">Degree</p>
+                <h3>AITM Bhatkal</h3>
+                <p class="lead">B.Tech in Computer Science &amp; Engineering (Data Science)</p>
+                <div class="cluster">
+                  <span class="tag">2nd year</span>
+                  <span class="tag">3rd semester</span>
+                </div>
+              </article>
+              <div class="stack">
+                <article class="card reveal">
+                  <h3>Coursework focus</h3>
+                  <ul class="about-card__list">
+                    <li>Programming fundamentals</li>
+                    <li>Data structures and problem solving</li>
+                    <li>Data science foundations</li>
+                  </ul>
+                  <p class="placeholder">[Detailed coursework will be added here.]</p>
+                </article>
+                <article class="card reveal">
+                  <h3>Beyond the syllabus</h3>
+                  <p class="muted">Origami, visual design, and gaming sharpen patience, pattern recognition, and a playful approach to making.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="achievements" aria-labelledby="achievements-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">07 — Achievements</p>
+              <h2 class="section-title" id="achievements-title">Milestones will collect here.</h2>
+              <p class="lead">Certifications, hackathons, and awards are coming soon.</p>
+            </div>
+            <div class="carousel reveal" data-carousel aria-roledescription="carousel" aria-label="Achievements carousel">
+              <div class="carousel__viewport">
+                <div class="carousel__track" data-carousel-track>
+                  <article class="carousel__slide card card--glass" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                    <p class="eyebrow">Certifications</p>
+                    <h3>Coming soon</h3>
+                    <p class="muted">Course completions and certificates will be listed here.</p>
+                    <span class="badge badge--muted">Placeholder</span>
+                  </article>
+                  <article class="carousel__slide card card--glass" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                    <p class="eyebrow">Hackathons</p>
+                    <h3>Coming soon</h3>
+                    <p class="muted">Hackathon participation and project outcomes will be added here.</p>
+                    <span class="badge badge--muted">Placeholder</span>
+                  </article>
+                  <article class="carousel__slide card card--glass" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                    <p class="eyebrow">Awards</p>
+                    <h3>Coming soon</h3>
+                    <p class="muted">Recognition and competition results will appear here.</p>
+                    <span class="badge badge--muted">Placeholder</span>
+                  </article>
+                </div>
+              </div>
+              <div class="carousel__controls">
+                <button class="carousel__btn" type="button" data-carousel-prev aria-label="Previous achievement"><span aria-hidden="true">←</span></button>
+                <div class="carousel__dots" data-carousel-dots></div>
+                <button class="carousel__btn" type="button" data-carousel-next aria-label="Next achievement"><span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contact" aria-labelledby="contact-title">
+          <div class="container">
+            <div class="section__header reveal">
+              <p class="eyebrow">08 — Contact</p>
+              <h2 class="section-title" id="contact-title">Let’s build something worth talking about.</h2>
+              <p class="lead">Open to internships, collaborations, and conversations about code, design, or data.</p>
+            </div>
+            <div class="contact-grid">
+              <a class="contact-card card card--interactive reveal" href="mailto:mohammedraheeq12@gmail.com">
+                <span class="contact-card__icon" aria-hidden="true">
+                  <svg class="icon icon--lg" viewBox="0 0 24 24"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                </span>
+                <span class="contact-card__label">Email</span>
+                <span class="contact-card__value">mohammedraheeq12@gmail.com</span>
+                <span class="contact-card__hint">Best for internships and collaborations <span aria-hidden="true">→</span></span>
+              </a>
+              <a class="contact-card card card--interactive reveal" href="https://github.com/mohammedraheeq12" target="_blank" rel="noreferrer">
+                <span class="contact-card__icon" aria-hidden="true">
+                  <svg class="icon icon--brand icon--lg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 012.9-.39c.98 0 1.97.13 2.9.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.56A11.51 11.51 0 0023.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+                </span>
+                <span class="contact-card__label">GitHub</span>
+                <span class="contact-card__value">mohammedraheeq12</span>
+                <span class="contact-card__hint">Code, experiments, and works in progress <span aria-hidden="true">↗</span></span>
+              </a>
+              <div class="contact-card card contact-card--muted reveal">
+                <span class="contact-card__icon contact-card__icon--text" aria-hidden="true">in</span>
+                <span class="contact-card__label">LinkedIn</span>
+                <span class="contact-card__value">[LinkedIn URL will be added]</span>
+                <span class="contact-card__hint">Placeholder</span>
+              </div>
+              <div class="contact-card card contact-card--muted reveal">
+                <span class="contact-card__icon contact-card__icon--text" aria-hidden="true">CV</span>
+                <span class="contact-card__label">Resume</span>
+                <span class="contact-card__value">[Resume will be added]</span>
+                <span class="contact-card__hint">Placeholder</span>
+              </div>
+            </div>
+            <div class="contact-cta glass reveal">
+              <div>
+                <p class="eyebrow">Availability</p>
+                <h3>Open to internships</h3>
+                <p>Have a role, project, or idea in mind? Send a note and let’s talk.</p>
+              </div>
+              <a class="btn btn--primary magnetic" href="mailto:mohammedraheeq12@gmail.com" data-magnetic>Email me <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" id="site-footer"></footer>
+    </div>
+    <nav class="mobile-bar" id="mobile-bar" aria-label="Mobile navigation"></nav>
+    <div class="custom-cursor" id="custom-cursor" data-cursor aria-hidden="true"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/templates.js" defer></script>
+  <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/projects.js" defer></script>
+  <script src="assets/js/charts.js" defer></script>
+  <script src="assets/js/cursor.js" defer></script>
+  <script src="assets/js/carousel.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

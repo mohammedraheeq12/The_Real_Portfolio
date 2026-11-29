@@ -1,0 +1,9 @@
+{
+  "name": "the-real-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Mohammed Raheeq",
+  "scripts": {
+    "check": "node --check assets/js/config.js && node --check assets/js/templates.js && node --check assets/js/theme.js && node --check assets/js/nav.js && node --check assets/js/animations.js && node --check assets/js/projects.js && node --check assets/js/charts.js && node --check assets/js/cursor.js && node --check assets/js/carousel.js && node --check assets/js/main.js"
+  }
+}

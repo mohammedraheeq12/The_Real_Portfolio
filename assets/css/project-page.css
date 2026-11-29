@@ -1,0 +1,116 @@
+.project-page .section {
+  padding-top: var(--space-10);
+}
+
+.project-page__container {
+  display: grid;
+  gap: var(--space-10);
+}
+
+.project-page__hero {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 75ch;
+}
+
+.project-page__hero .section-title {
+  margin-block: 0;
+}
+
+.project-page__meta {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-muted);
+}
+
+.project-page__meta div {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.project-page__meta dt {
+  color: var(--text-subtle);
+  font-size: var(--text-xs);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.project-page__meta dd {
+  margin: 0;
+  font-weight: var(--font-weight-bold);
+}
+
+.project-page__section {
+  display: grid;
+  gap: var(--space-3);
+  max-width: 75ch;
+}
+
+.project-page__section h2 {
+  font-size: var(--text-2xl);
+}
+
+.project-page__grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.project-page__grid .card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.project-page__gallery {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.project-page__panel {
+  display: grid;
+  place-items: center;
+  min-height: 12rem;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-muted);
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+}
+
+.project-page__next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border);
+}
+
+@media (min-width: 768px) {
+  .project-page__meta {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .project-page__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .project-page__gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .project-page__gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

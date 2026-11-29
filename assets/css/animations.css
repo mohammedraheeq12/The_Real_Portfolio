@@ -1,0 +1,153 @@
+@view-transition {
+  navigation: auto;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-1rem);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+::view-transition-old(root) {
+  animation: fade-out 180ms var(--ease-out);
+}
+
+::view-transition-new(root) {
+  animation: fade-in 280ms var(--ease-out);
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(1.5rem);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+}
+
+.hero--animate .eyebrow,
+.hero--animate .hero__badge,
+.hero--animate .hero__lead,
+.hero--animate .hero__roles,
+.hero--animate .hero__actions,
+.hero--animate .hero__meta {
+  opacity: 0;
+}
+
+.hero--animate .hero__letter {
+  opacity: 0;
+}
+
+.hero--animate .hero__avatar {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.hero__avatar.is-visible {
+  opacity: 1;
+  transform: none;
+  transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-spring);
+}
+
+.hero__cursor {
+  display: inline-block;
+  width: 0.08em;
+  height: 1em;
+  margin-left: 0.08em;
+  background: var(--primary);
+  vertical-align: -0.1em;
+  animation: blink 1s steps(2, start) infinite;
+}
+
+.float {
+  animation: float 7s var(--ease-out) infinite;
+}
+
+.float--slow {
+  animation-duration: 11s;
+}
+
+.float--slower {
+  animation-duration: 15s;
+}
+
+@media (max-width: 767px) {
+  .float {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero--animate .eyebrow,
+  .hero--animate .hero__badge,
+  .hero--animate .hero__lead,
+  .hero--animate .hero__roles,
+  .hero--animate .hero__actions,
+  .hero--animate .hero__meta,
+  .hero--animate .hero__letter,
+  .hero--animate .hero__avatar {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero__cursor {
+    animation: none;
+  }
+
+  .float {
+    animation: none;
+  }
+}

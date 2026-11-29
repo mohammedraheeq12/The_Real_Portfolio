@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    // A 404 page is served at the URL that failed, so relative asset paths
+    // would resolve against that depth. Set SITE_ROOT to your deployment root:
+    //   "/"                      custom domain or <user>.github.io
+    //   "/The_Real_Portfolio/"   GitHub Pages project site (current default)
+    (function () {
+      if (location.protocol === "file:") {
+        return;
+      }
+      var SITE_ROOT = "/The_Real_Portfolio/";
+      var base = document.createElement("base");
+      base.href = SITE_ROOT;
+      document.head.appendChild(base);
+    })();
+  </script>
+  <title>Page not found — Mohammed Raheeq</title>
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.dataset.jsReady) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+    try {
+      var storedTheme = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = storedTheme === "dark" ? "dark" : "light";
+    } catch (error) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/project-page.css">
+</head>
+<body data-page="not-found" data-base="">
+  <div class="page">
+    <header class="site-header" id="site-header"></header>
+    <aside class="side-rail" id="side-rail" aria-label="Section navigation"></aside>
+    <div class="site-content">
+      <main class="site-main">
+        <section class="section section--hero">
+          <div class="container reveal">
+            <p class="eyebrow">404</p>
+            <h1 class="section-title">Page not found</h1>
+            <p class="lead">The page you are looking for does not exist.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="index.html">Back home</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" id="site-footer"></footer>
+    </div>
+    <nav class="mobile-bar" id="mobile-bar" aria-label="Mobile navigation"></nav>
+    <div class="custom-cursor" id="custom-cursor" data-cursor aria-hidden="true"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/templates.js" defer></script>
+  <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/nav.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/projects.js" defer></script>
+  <script src="assets/js/charts.js" defer></script>
+  <script src="assets/js/cursor.js" defer></script>
+  <script src="assets/js/carousel.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Project 01 case study placeholder for Mohammed Raheeq.">
+  <title>Project 01 — Mohammed Raheeq</title>
+  <script>
+    document.documentElement.classList.add("js");
+    window.setTimeout(function () {
+      if (!document.documentElement.dataset.jsReady) {
+        document.documentElement.classList.remove("js");
+      }
+    }, 3000);
+    try {
+      var storedTheme = localStorage.getItem("portfolio-theme");
+      document.documentElement.dataset.theme = storedTheme === "dark" ? "dark" : "light";
+    } catch (error) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/sections.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/project-page.css">
+</head>
+<body data-page="project" data-base="../">
+  <div class="page">
+    <header class="site-header" id="site-header"></header>
+    <aside class="side-rail" id="side-rail" aria-label="Section navigation"></aside>
+    <div class="site-content">
+      <main class="site-main project-page">
+        <section class="section">
+          <div class="container project-page__container">
+            <a class="back-link" href="../index.html#projects">← Back to projects</a>
+            <header class="project-page__hero reveal">
+              <p class="eyebrow">Project 01 · Placeholder</p>
+              <h1 class="section-title">Project title placeholder</h1>
+              <p class="lead">A concise project summary will go here, explaining what the project is and why it matters.</p>
+            </header>
+            <dl class="project-page__meta reveal">
+              <div><dt>Role</dt><dd>Placeholder</dd></div>
+              <div><dt>Timeline</dt><dd>Placeholder</dd></div>
+              <div><dt>Stack</dt><dd>Placeholder</dd></div>
+              <div><dt>Status</dt><dd>Placeholder</dd></div>
+            </dl>
+            <div class="project-page__section reveal">
+              <p class="eyebrow">Overview</p>
+              <h2>Context and challenge</h2>
+              <p>Use this space to describe the problem, the constraints, and the outcome. The final case study will include the real project story.</p>
+              <p class="placeholder">[Project overview, goals, and results will be added here.]</p>
+            </div>
+            <div class="project-page__grid">
+              <article class="card reveal">
+                <h3>Approach</h3>
+                <p class="muted">How the work was planned and built will be described here.</p>
+              </article>
+              <article class="card reveal">
+                <h3>Decisions</h3>
+                <p class="muted">Key design and technical choices will be explained here.</p>
+              </article>
+              <article class="card reveal">
+                <h3>Outcome</h3>
+                <p class="muted">Results, learnings, and next steps will be summarised here.</p>
+              </article>
+            </div>
+            <div class="project-page__section reveal">
+              <p class="eyebrow">Visuals</p>
+              <h2>Selected frames</h2>
+              <div class="project-page__gallery">
+                <div class="project-page__panel"><span>Visual placeholder 01</span></div>
+                <div class="project-page__panel"><span>Visual placeholder 02</span></div>
+                <div class="project-page__panel"><span>Visual placeholder 03</span></div>
+              </div>
+            </div>
+            <nav class="project-page__next reveal" aria-label="Project navigation">
+              <a class="btn btn--ghost" href="../index.html#projects">← All projects</a>
+              <a class="btn btn--primary" href="project-02.html">Next project <span aria-hidden="true">→</span></a>
+            </nav>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" id="site-footer"></footer>
+    </div>
+    <nav class="mobile-bar" id="mobile-bar" aria-label="Mobile navigation"></nav>
+    <div class="custom-cursor" id="custom-cursor" data-cursor aria-hidden="true"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/templates.js" defer></script>
+  <script src="../assets/js/theme.js" defer></script>
+  <script src="../assets/js/nav.js" defer></script>
+  <script src="../assets/js/animations.js" defer></script>
+  <script src="../assets/js/projects.js" defer></script>
+  <script src="../assets/js/charts.js" defer></script>
+  <script src="../assets/js/cursor.js" defer></script>
+  <script src="../assets/js/carousel.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

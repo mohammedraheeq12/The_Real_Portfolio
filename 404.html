@@ -3,21 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>
-    // A 404 page is served at the URL that failed, so relative asset paths
-    // would resolve against that depth. Set SITE_ROOT to your deployment root:
-    //   "/"                      custom domain or <user>.github.io
-    //   "/The_Real_Portfolio/"   GitHub Pages project site (current default)
-    (function () {
-      if (location.protocol === "file:") {
-        return;
-      }
-      var SITE_ROOT = "/The_Real_Portfolio/";
-      var base = document.createElement("base");
-      base.href = SITE_ROOT;
-      document.head.appendChild(base);
-    })();
-  </script>
+  <!-- Deployment root: "/" for Vercel or a custom domain; "/repo-name/" for a GitHub Pages project site. -->
+  <base href="/">
   <title>Page not found — Mohammed Raheeq</title>
   <script>
     document.documentElement.classList.add("js");

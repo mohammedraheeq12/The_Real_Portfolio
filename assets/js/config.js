@@ -5,12 +5,8 @@ window.Portfolio.config = {
   roles: ["Vibecoder", "Graphic Designer", "Gamer"],
   email: "mohammedraheeq12@gmail.com",
   github: "https://github.com/mohammedraheeq12",
-  linkedin: "",
-  location: "",
+  linkedin: "https://www.linkedin.com/in/mohammed-raheeq-1640313ba/",
+  location: "Murdeshwar, Karnataka, India",
   availability: "Open to internships",
-  resumeUrl: "",
-  supabase: {
-    url: "https://YOUR-PROJECT.supabase.co",
-    anonKey: "YOUR-ANON-KEY"
-  }
+  resumeUrl: ""
 };

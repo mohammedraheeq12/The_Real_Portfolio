@@ -52,7 +52,7 @@
             </div>
             <div class="hero__identity">
               <h1 class="hero__name" id="hero-title" data-split-name>Mohammed Raheeq</h1>
-              <div class="hero__avatar" data-hero-avatar aria-hidden="true"><span>MR</span></div>
+              <div class="hero__avatar" data-hero-avatar aria-hidden="true"><img src="assets/images/profile.jpg" alt="" width="1250" height="1250"></div>
             </div>
             <p class="hero__roles">
               <span class="hero__roles-prefix">I am a </span><span data-typewriter>Vibecoder</span><span class="hero__cursor" aria-hidden="true"></span>
@@ -63,7 +63,7 @@
               <a class="btn btn--ghost magnetic" href="#contact" data-magnetic>Let's talk <span aria-hidden="true">↗</span></a>
             </div>
             <div class="hero__meta">
-              <span>B.Tech CSE · Data Science</span>
+              <span>BE CSE · Data Science</span>
               <span>AITM Bhatkal</span>
               <span>2nd year · 3rd semester</span>
             </div>
@@ -91,7 +91,7 @@
               </article>
               <article class="card card--glass about-card about-card--accent bento__span-4 reveal">
                 <p class="about-card__label">Currently</p>
-                <h3>B.Tech CSE<br>Data Science</h3>
+                <h3>BE CSE<br>Data Science</h3>
                 <p>AITM Bhatkal</p>
                 <div class="cluster">
                   <span class="tag">2nd year</span>
@@ -141,21 +141,21 @@
             <div class="skills-layout">
               <article class="card card--glass skills-panel reveal">
                 <h3 class="skills-panel__title">Languages</h3>
-                <div class="progress" style="--progress: 70%">
+                <div class="progress" style="--progress: 40%">
                   <div class="progress__meta"><span>Python</span><span class="muted">Intermediate</span></div>
-                  <div class="progress__track" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><span class="progress__bar"></span></div>
-                </div>
-                <div class="progress" style="--progress: 65%">
-                  <div class="progress__meta"><span>C</span><span class="muted">Intermediate</span></div>
-                  <div class="progress__track" role="progressbar" aria-label="C proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="progress__bar"></span></div>
+                  <div class="progress__track" role="progressbar" aria-label="Python proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span class="progress__bar"></span></div>
                 </div>
                 <div class="progress" style="--progress: 40%">
-                  <div class="progress__meta"><span>Java</span><span class="muted">Beginner</span></div>
-                  <div class="progress__track" role="progressbar" aria-label="Java proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span class="progress__bar"></span></div>
+                  <div class="progress__meta"><span>C</span><span class="muted">Intermediate</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="C proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span class="progress__bar"></span></div>
                 </div>
-                <div class="progress" style="--progress: 75%">
+                <div class="progress" style="--progress: 20%">
+                  <div class="progress__meta"><span>Java</span><span class="muted">Beginner</span></div>
+                  <div class="progress__track" role="progressbar" aria-label="Java proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><span class="progress__bar"></span></div>
+                </div>
+                <div class="progress" style="--progress: 40%">
                   <div class="progress__meta"><span>HTML</span><span class="muted">Intermediate</span></div>
-                  <div class="progress__track" role="progressbar" aria-label="HTML proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span class="progress__bar"></span></div>
+                  <div class="progress__track" role="progressbar" aria-label="HTML proficiency" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40"><span class="progress__bar"></span></div>
                 </div>
               </article>
               <article class="card card--glass skills-panel reveal">
@@ -196,69 +196,48 @@
             <div class="section__header reveal">
               <p class="eyebrow">03 — Projects</p>
               <h2 class="section-title" id="projects-title">Selected experiments and works in progress.</h2>
-              <p class="lead">Two featured placeholders are ready for real case studies. Expand a card for a quick overview or open the full project page.</p>
+              <p class="lead">A civic-tech platform built at Code for Innovex '26 — with more work on the way.</p>
             </div>
             <div class="projects-grid">
               <article class="project-card card card--glass reveal" data-project-card>
                 <div class="project-card__top">
                   <span class="project-card__index">01</span>
-                  <span class="badge badge--muted">Placeholder</span>
+                  <span class="badge badge--muted">Working prototype</span>
                 </div>
-                <div class="project-card__visual" aria-hidden="true"><span>01</span></div>
-                <h3>Project title placeholder</h3>
-                <p class="muted">A short project summary will sit here, describing the problem, the approach, and the outcome.</p>
+                <div class="project-card__visual project-card__visual--image">
+                  <img src="assets/images/upstreet-graphic.svg" alt="UpStreet graphic showing a reported pothole, map pins, and an incident status card" width="1200" height="675" loading="lazy" />
+                </div>
+                <h3>UpStreet — Better Roads</h3>
+                <p class="muted">A community-powered platform making road problems visible and authorities accountable.</p>
                 <div class="cluster">
-                  <span class="tag">Python</span>
                   <span class="tag">HTML</span>
-                  <span class="tag">Figma</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">Supabase</span>
+                  <span class="tag">PostGIS</span>
                 </div>
                 <div class="project-card__actions">
                   <button class="btn btn--ghost btn--sm" type="button" data-project-toggle aria-expanded="false" aria-controls="project-01-details">View details</button>
                   <a class="btn btn--primary btn--sm" href="projects/project-01.html">Open case study <span aria-hidden="true">→</span></a>
                 </div>
                 <div class="project-card__details" id="project-01-details" hidden>
-                  <p>Placeholder: this area will hold the project context, your role, and the key decisions behind the build.</p>
+                  <p>UpStreet lets citizens report potholes, damaged roads, broken footpaths, and waterlogging, then track repairs through community upvoting, GIS mapping, and after-repair photo verification.</p>
                   <div class="project-card__facts">
-                    <div><span>Role</span><span>Placeholder</span></div>
-                    <div><span>Timeline</span><span>Placeholder</span></div>
-                    <div><span>Stack</span><span>Placeholder</span></div>
-                  </div>
-                </div>
-              </article>
-              <article class="project-card card card--glass reveal" data-project-card>
-                <div class="project-card__top">
-                  <span class="project-card__index">02</span>
-                  <span class="badge badge--muted">Placeholder</span>
-                </div>
-                <div class="project-card__visual" aria-hidden="true"><span>02</span></div>
-                <h3>Project title placeholder</h3>
-                <p class="muted">A second case study placeholder for a data-driven or design-led project.</p>
-                <div class="cluster">
-                  <span class="tag">Data Science</span>
-                  <span class="tag">Canva</span>
-                  <span class="tag">Charts</span>
-                </div>
-                <div class="project-card__actions">
-                  <button class="btn btn--ghost btn--sm" type="button" data-project-toggle aria-expanded="false" aria-controls="project-02-details">View details</button>
-                  <a class="btn btn--primary btn--sm" href="projects/project-02.html">Open case study <span aria-hidden="true">→</span></a>
-                </div>
-                <div class="project-card__details" id="project-02-details" hidden>
-                  <p>Placeholder: this area will hold the project context, your role, and the key decisions behind the build.</p>
-                  <div class="project-card__facts">
-                    <div><span>Role</span><span>Placeholder</span></div>
-                    <div><span>Timeline</span><span>Placeholder</span></div>
-                    <div><span>Stack</span><span>Placeholder</span></div>
+                    <div><span>Role</span><span>Full-stack Developer</span></div>
+                    <div><span>Timeline</span><span>November 2026</span></div>
+                    <div><span>Stack</span><span>Python · FastAPI · Supabase</span></div>
                   </div>
                 </div>
               </article>
               <article class="project-card project-card--placeholder card reveal">
                 <div class="project-card__top">
-                  <span class="project-card__index">03</span>
+                  <span class="project-card__index">02</span>
                   <span class="badge badge--muted">Coming soon</span>
                 </div>
                 <div class="project-card__visual" aria-hidden="true"><span>+</span></div>
-                <h3>Next project loading</h3>
-                <p class="muted">A reserved space for the next build. New work will be added as it is finished.</p>
+                <h3>Project 02 — coming soon</h3>
+                <p class="muted">The next case study is in progress.</p>
                 <div class="project-card__actions">
                   <a class="btn btn--ghost btn--sm" href="#contact">Suggest a collaboration <span aria-hidden="true">↗</span></a>
                 </div>
@@ -355,8 +334,8 @@ focus.groupby("week")["hours"].mean()</code></pre>
             <div class="split">
               <article class="card card--glass education-card reveal">
                 <p class="eyebrow">Degree</p>
-                <h3>AITM Bhatkal</h3>
-                <p class="lead">B.Tech in Computer Science &amp; Engineering (Data Science)</p>
+                <h3>Anjuman Institute of Technology and Management, Bhatkal</h3>
+                <p class="lead">BE in CSE (Data Science)</p>
                 <div class="cluster">
                   <span class="tag">2nd year</span>
                   <span class="tag">3rd semester</span>
@@ -370,7 +349,7 @@ focus.groupby("week")["hours"].mean()</code></pre>
                     <li>Data structures and problem solving</li>
                     <li>Data science foundations</li>
                   </ul>
-                  <p class="placeholder">[Detailed coursework will be added here.]</p>
+                  <p class="muted">More coursework coming soon.</p>
                 </article>
                 <article class="card reveal">
                   <h3>Beyond the syllabus</h3>
@@ -444,17 +423,17 @@ focus.groupby("week")["hours"].mean()</code></pre>
                 <span class="contact-card__value">mohammedraheeq12</span>
                 <span class="contact-card__hint">Code, experiments, and works in progress <span aria-hidden="true">↗</span></span>
               </a>
-              <div class="contact-card card contact-card--muted reveal">
+              <a class="contact-card card card--interactive reveal" href="https://www.linkedin.com/in/mohammed-raheeq-1640313ba/" target="_blank" rel="noreferrer">
                 <span class="contact-card__icon contact-card__icon--text" aria-hidden="true">in</span>
                 <span class="contact-card__label">LinkedIn</span>
-                <span class="contact-card__value">[LinkedIn URL will be added]</span>
-                <span class="contact-card__hint">Placeholder</span>
-              </div>
+                <span class="contact-card__value">mohammed-raheeq</span>
+                <span class="contact-card__hint">Connect on LinkedIn <span aria-hidden="true">↗</span></span>
+              </a>
               <div class="contact-card card contact-card--muted reveal">
                 <span class="contact-card__icon contact-card__icon--text" aria-hidden="true">CV</span>
                 <span class="contact-card__label">Resume</span>
-                <span class="contact-card__value">[Resume will be added]</span>
-                <span class="contact-card__hint">Placeholder</span>
+                <span class="contact-card__value">Coming soon</span>
+                <span class="contact-card__hint">Check back soon</span>
               </div>
             </div>
             <div class="contact-cta glass reveal">
@@ -476,7 +455,6 @@ focus.groupby("week")["hours"].mean()</code></pre>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
   <script src="assets/js/config.js" defer></script>
   <script src="assets/js/templates.js" defer></script>
   <script src="assets/js/theme.js" defer></script>
